@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.edition-desktop",
+  "name": "Awesome-OS Desktop Edition Capability",
+  "version": "0.0.0-td8692087.88b4612e.0e25daf7.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "Clean end-user Awesome-OS Desktop Edition workstation starting with Windows 3.11 parity (cap-wm + cap-desktop) and evolving to Liquid Glass.",
+  "kinds": [
+    "edition"
+  ],
+  "isolation": "section",
+  "kernelProfile": "default-bore",
+  "osCaps": [
+    "PROACTOR_NATIVE_IO",
+    "PROCESS_JOB_TREE"
+  ],
+  "provides": [
+    "edition.desktop",
+    "edition.desktop.profile",
+    "edition.desktop.bootConfig",
+    "edition.desktop.shellPreset"
+  ],
+  "requires": [
+    "io.github.awesome-os.kernel-linux",
+    "io.github.awesome-os.cap-wm",
+    "io.github.awesome-os.cap-desktop",
+    "io.github.awesome-os.cap-notebook",
+    "io.github.awesome-os.cap-labels",
+    "io.github.awesome-os.cap-noqtis",
+    "io.github.awesome-os.cap-updater",
+    "io.github.awesome-os.cap-recovery"
+  ],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "d8692087",
+    "signature": "88b4612e",
+    "impl": "0e25daf7"
+  }
+}

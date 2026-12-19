@@ -1,0 +1,15 @@
+{
+  "name": "@awesome-os/edition-desktop",
+  "version": "0.0.0-td8692087.88b4612e.0e25daf7.0",
+  "type": "module",
+  "description": "Awesome-OS Desktop Edition — clean end-user workstation starting with Windows 3.11 parity (cap-wm + cap-desktop) and evolving to Liquid Glass.",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/edition-desktop.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "Apache-2.0"
+}

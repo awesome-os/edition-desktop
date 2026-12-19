@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "edition": "edition-desktop",
+  "kernelProfile": "default-bore",
+  "telemetry": {
+    "enabled": false,
+    "crashReports": false,
+    "usageMetrics": false
+  },
+  "updates": {
+    "provider": "io.github.awesome-os.cap-updater",
+    "atomic": true,
+    "rollbackEnabled": true,
+    "recoveryProvider": "io.github.awesome-os.cap-recovery"
+  },
+  "shellPreset": {
+    "shellMode": "win311",
+    "theme": "win311-classic",
+    "windowManager": "io.github.awesome-os.cap-wm",
+    "desktopShell": "io.github.awesome-os.cap-desktop",
+    "supportedShellModes": [
+      "win311",
+      "liquid-glass"
+    ],
+    "pinnedApps": [
+      "program-manager",
+      "file-manager",
+      "notebook",
+      "control-panel",
+      "terminal",
+      "updater"
+    ]
+  },
+  "capabilities": [
+    "io.github.awesome-os.cap-wm",
+    "io.github.awesome-os.cap-desktop",
+    "io.github.awesome-os.cap-notebook",
+    "io.github.awesome-os.cap-labels",
+    "io.github.awesome-os.cap-noqtis",
+    "io.github.awesome-os.cap-updater",
+    "io.github.awesome-os.cap-recovery"
+  ],
+  "bootCmdlineFlags": [
+    "quiet",
+    "splash",
+    "nowatchdog",
+    "zswap.enabled=0",
+    "threadirqs",
+    "preempt=full"
+  ]
+}

@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/edition-desktop (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-td8692087.88b4612e.0e25daf7.0
+abi=d8692087
+signature=88b4612e
+impl=0e25daf7
+version=0.0.0-td8692087.88b4612e.0e25daf7.0
+release=https://github.com/awesome-os/edition-desktop/releases/download/v0.0.0-td8692087.88b4612e.0e25daf7.0
+source_commit=0000000000000000000000000000000000000000
+win32_x86_64=8fb2511af869b5ecd725faca02644a0b30976c42886fe244564d2f1692b2f763
+linux_x86_64=8fb2511af869b5ecd725faca02644a0b30976c42886fe244564d2f1692b2f763
+linux_aarch64=8fb2511af869b5ecd725faca02644a0b30976c42886fe244564d2f1692b2f763
+darwin_arm64=8fb2511af869b5ecd725faca02644a0b30976c42886fe244564d2f1692b2f763
