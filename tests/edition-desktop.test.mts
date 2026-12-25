@@ -66,7 +66,7 @@ test('getDesktopShellPreset defaults to win311 parity with win311-classic theme 
   assert.equal(preset.theme, 'win311-classic');
   assert.equal(preset.windowManager, 'io.github.awesome-os.cap-wm');
   assert.equal(preset.desktopShell, 'io.github.awesome-os.cap-desktop');
-  assert.deepEqual(preset.supportedShellModes, ['win311', 'liquid-glass']);
+  assert.deepEqual(preset.supportedShellModes, ['win311', 'modern-glass']);
   assert.ok(preset.pinnedApps.length > 0);
   assert.ok(preset.pinnedApps.includes('program-manager'));
   assert.ok(preset.pinnedApps.includes('file-manager'));

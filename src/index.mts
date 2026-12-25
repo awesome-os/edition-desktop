@@ -9,7 +9,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export type DesktopShellMode = 'win311' | 'liquid-glass';
+export type DesktopShellMode = 'win311' | 'modern-glass';
 
 export interface DesktopTelemetryPolicy {
   readonly enabled: boolean;

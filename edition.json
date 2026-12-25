@@ -20,7 +20,7 @@
     "desktopShell": "io.github.awesome-os.cap-desktop",
     "supportedShellModes": [
       "win311",
-      "liquid-glass"
+      "modern-glass"
     ],
     "pinnedApps": [
       "program-manager",
